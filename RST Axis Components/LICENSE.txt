@@ -1,0 +1,34 @@
+RST Axis Components
+Copyright © 2026 Fernando Díaz & Reset Type Studio. All rights reserved.
+
+This plug-in for Glyphs is free to use. It is not open source.
+
+YOU MAY
+
+- Install and use this plug-in free of charge, for personal and commercial
+  work. The fonts and any other work you make with it are entirely yours.
+- Share complete, unmodified copies of this plug-in free of charge, as long
+  as this license is included.
+
+YOU MAY NOT
+
+- Modify, adapt or translate this plug-in, or create derivative works from it.
+- Copy its code, in whole or in part, into other software.
+- Sell, rent or sublicense this plug-in, or charge for it in any way, alone or
+  as part of another product or service.
+- Remove or alter this license or the copyright notices.
+
+The source code can be read because of the way Python plug-ins for Glyphs
+work. That does not grant any rights beyond the ones listed above. For any
+other use, ask Fernando Díaz & Reset Type Studio for written permission first.
+
+Third-party material included with this plug-in remains under its own terms.
+
+NO WARRANTY
+
+THIS PLUG-IN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THIS PLUG-IN OR ITS USE.
